@@ -1,4 +1,4 @@
-```html
+```vuejs
  <template>
     <div>
         web-socket.vue
