@@ -1,5 +1,4 @@
-`
-<template>
+`<template>
     <div>
         web-socket.vue
     </div>
@@ -55,5 +54,4 @@
         }
     };
 
-</script>
-`
+</script>`
