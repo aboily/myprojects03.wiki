@@ -1,10 +1,10 @@
-`<template>`
-    `<div>`
-        `web-socket.vue`
-    `</div>`
-`</template>`
+``<template>
+    <div>
+        web-socket.vue
+    </div>
+</template>
 
-``<script>
+<script>
     export default {
 
         methods: {
